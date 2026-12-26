@@ -4,390 +4,189 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ICPC Kanpur Regionals 2026 — BTech in CP</title>
-  <meta name="description" content="Contest flow and regional recap for team BTech in CP (Rishihood University, Gandhinagar G86) at the 2026 ICPC Kanpur Multi-Site Regional: Rank 1 before freeze, Rank 4 final, 10/11 solved, 0 penalties." />
+  <meta name="description" content="Contest flow and regional recap for team BTech in CP (Rishihood University, Gandhinagar G86) at the 2026 ICPC Kanpur Multi-Site Regional." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./styles/tokens.css" />
-  <link rel="stylesheet" href="./styles/main.css" />
-  <link rel="stylesheet" href="./styles/components.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles/style.css" />
 </head>
 <body>
-  <div class="bg-grid" aria-hidden="true"></div>
-  <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
-
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Back to top">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span class="brand-text">BTech in CP</span>
-        <span class="brand-tag">G86</span>
-      </a>
-
-      <nav class="header-nav" aria-label="Primary navigation">
+      <a class="site-name" href="#top">Jigyasu Kalyan</a>
+      <nav class="nav-links" aria-label="Page sections">
         <a href="#morning">Morning</a>
-        <a href="#problems">Problems</a>
-        <a href="#timeline">Timeline</a>
+        <a href="#run">The Run</a>
         <a href="#scoreboard">Scoreboard</a>
-        <a href="#gallery">Photos</a>
         <a href="#takeaways">Takeaways</a>
+        <button class="theme-btn" id="themeToggle" type="button" aria-label="Toggle color theme" title="Toggle theme (T)">
+          <span class="label-dark">Light</span>
+          <span class="label-light">Dark</span>
+        </button>
       </nav>
-
-      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle color theme" title="Toggle theme (Shortcut: T)">
-        <span class="theme-icon theme-icon-sun" aria-hidden="true">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="4"></circle>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-          </svg>
-        </span>
-        <span class="theme-icon theme-icon-moon" aria-hidden="true">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
-        </span>
-      </button>
     </div>
   </header>
 
-  <main id="top">
-    <!-- Hero Section -->
-    <section class="hero">
-      <div class="container hero-grid">
-        <div class="hero-copy">
-          <div class="eyebrow">
-            <span class="status-pill status-pill-ac">Rank 1 pre-freeze</span>
-            <span class="eyebrow-arrow" aria-hidden="true">→</span>
-            <span class="status-pill status-pill-final">Rank 4 final</span>
-          </div>
+  <main id="top" class="container article">
+    <header class="post-header">
+      <p class="post-meta">
+        <span>26 Dec 2026</span>
+        <span aria-hidden="true">·</span>
+        <span>ICPC Kanpur Multi-Site Regional</span>
+        <span aria-hidden="true">·</span>
+        <span>Gandhinagar G86</span>
+      </p>
+      <h1 class="post-title">ICPC Kanpur Regionals 2026: Rank 1 Before Freeze, Rank 4 Final</h1>
+      <p class="post-subtitle">
+        Six hours of patchy sleep, pre-contest nerves, ten solves, and zero penalties on team <strong>BTech in CP</strong>.
+      </p>
 
-          <h1 class="hero-title">
-            ICPC Kanpur Regionals 2026:
-            <span class="gradient-text">Ten Solves, Zero Penalties.</span>
-          </h1>
-
-          <p class="hero-subtitle">
-            Six hours of patchy sleep, a late paracetamol just to drift off, pre-contest nerves at Gandhinagar Centre G86 — and a clean five-hour run with <strong>Priyanshu bhaiya</strong> and <strong>Amod bhaiya</strong> that put <strong>BTech in CP</strong> at the top before freeze and 4th overall.
-          </p>
-
-          <div class="meta-row">
-            <span class="meta-item">
-              <span class="meta-label">Site</span>
-              <span class="meta-value">Gandhinagar · G86</span>
-            </span>
-            <span class="meta-sep" aria-hidden="true">•</span>
-            <span class="meta-item">
-              <span class="meta-label">University</span>
-              <span class="meta-value">Rishihood University</span>
-            </span>
-            <span class="meta-sep" aria-hidden="true">•</span>
-            <span class="meta-item">
-              <span class="meta-label">Dates</span>
-              <span class="meta-value">22–23 Dec 2026</span>
-            </span>
-          </div>
-
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#timeline">Read the 5-hour flow</a>
-            <a class="btn btn-ghost" href="#scoreboard">View top of board</a>
-          </div>
+      <div class="summary-strip" aria-label="Contest result summary">
+        <div class="summary-item">
+          <span class="summary-label">Result</span>
+          <span class="summary-value">Rank 1 → Rank 4</span>
         </div>
+        <div class="summary-item">
+          <span class="summary-label">Solved</span>
+          <span class="summary-value">10 / 11</span>
+        </div>
+        <div class="summary-item">
+          <span class="summary-label">Penalties</span>
+          <span class="summary-value accent">0 WA</span>
+        </div>
+        <div class="summary-item">
+          <span class="summary-label">Last Solve</span>
+          <span class="summary-value mono">03:33:00</span>
+        </div>
+      </div>
+    </header>
 
-        <aside class="stats-panel" aria-label="Contest summary metrics">
-          <div class="stats-panel-header">
-            <span class="mono-label">OFFICIAL RESULT</span>
-            <span class="score-badge">SCORE 1000</span>
-          </div>
+    <section id="morning" class="post-section">
+      <p class="lead">
+        The hardest part of regional morning isn't always the first problem — it's the two hours before the terminal unlocks.
+      </p>
+      <p>
+        The night before, I couldn't fall asleep until past midnight. Around 12:15 I gave up waiting it out, took a paracetamol just to take the edge off and drift off, and finally crashed close to 1:00 AM. My alarm went off around 7:15 AM. Quick freshen-up, breakfast, and straight to the centre.
+      </p>
+      <p>
+        Sitting before the start, I started feeling a bit warm and noticeably tense. You do the usual checks — breathing slowly, reminding yourself you've already done the reps, trying not to spiral before a single line of C++ is written.
+      </p>
+      <p>
+        Once the contest actually began, the noise faded into the routine we'd built with <strong>Priyanshu bhaiya</strong> and <strong>Amod bhaiya</strong> — and the guidance from <strong>Nakul sir</strong> over the past year.
+      </p>
+    </section>
 
-          <div class="stats-grid">
-            <div class="stat-card">
-              <span class="stat-label">Solved</span>
-              <span class="stat-value accent-green">10<span class="stat-dim">/11</span></span>
-              <span class="stat-note">Missing E &amp; L</span>
-            </div>
-            <div class="stat-card">
-              <span class="stat-label">WA Penalties</span>
-              <span class="stat-value accent-green">0</span>
-              <span class="stat-note">Clean scoreboard</span>
-            </div>
-            <div class="stat-card">
-              <span class="stat-label">Last Solve</span>
-              <span class="stat-value mono">03:33:00</span>
-              <span class="stat-note">Earliest among 10-solve teams</span>
-            </div>
-            <div class="stat-card">
-              <span class="stat-label">Total Time</span>
-              <span class="stat-value mono">15:11:29</span>
-              <span class="stat-note">Final Rank #4 overall</span>
-            </div>
-          </div>
+    <section id="run" class="post-section">
+      <h2>The 5-Hour Contest Flow</h2>
+      <p class="section-note">
+        Team <strong>BTech in CP</strong> (Rishihood University, Centre G86) solved <code>A, B, C, D, F, G, H, I, J, N</code> with zero penalties and a total time of <code>15:11:29</code>, leaving <code>E</code> and <code>L</code> on the board.
+      </p>
 
-          <div class="team-strip">
-            <div class="team-strip-row">
-              <span class="team-role">Team</span>
-              <span class="team-names">Priyanshu · Amod · Jigyasu</span>
-            </div>
-            <div class="team-strip-row">
-              <span class="team-role">Mentor</span>
-              <span class="team-names">Nakul sir</span>
-            </div>
-          </div>
-        </aside>
+      <ol class="flow-list">
+        <li>
+          <span class="flow-time mono">00:00 – 01:00</span>
+          <h3>Opening Hour</h3>
+          <p>Settling in past the pre-contest tension, splitting reads, and getting early ACs cleanly. <em>(Add who opened which problems first and any memorable handoffs here.)</em></p>
+        </li>
+        <li>
+          <span class="flow-time mono">01:00 – 03:33</span>
+          <h3>Mid-Contest Momentum</h3>
+          <p>All ten solves landed without a single wrong submission. We hit our final solve at <code>03:33:00</code> — the earliest last AC among all 10-solve teams.</p>
+        </li>
+        <li>
+          <span class="flow-time mono">03:33 – 05:00</span>
+          <h3>The Freeze (Rank 1)</h3>
+          <p>Sitting at Rank 1 before freeze while pushing on <strong>E</strong> and <strong>L</strong>. <em>(Add what you tried during the freeze and where E and L stalled.)</em></p>
+        </li>
+        <li>
+          <span class="flow-time mono">Reveal</span>
+          <h3>Final Standings (Rank 4)</h3>
+          <p>Watching the frozen submissions resolve into a 4th-place overall finish with a score of 1000 and 0 penalties.</p>
+        </li>
+      </ol>
+
+      <figure class="photo-placeholder">
+        <div class="photo-box">Add team photo or scoreboard freeze screenshot here</div>
+        <figcaption>Place image files inside <code>assets/</code> and replace this placeholder with an <code>&lt;img&gt;</code> tag.</figcaption>
+      </figure>
+    </section>
+
+    <section id="scoreboard" class="post-section">
+      <h2>Top of the Board</h2>
+      <p class="section-note">Official 2026 ICPC Kanpur Multi-Site Regional standings across Kanpur, Gandhinagar, and Pune.</p>
+
+      <div class="table-wrap">
+        <table class="scoreboard">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Team</th>
+              <th>Institute · Site</th>
+              <th class="num">Solved</th>
+              <th class="num">Total Time</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="mono">1</td>
+              <td>just_good</td>
+              <td>IIT Bombay · Pune P32</td>
+              <td class="num">11</td>
+              <td class="num">—</td>
+            </tr>
+            <tr>
+              <td class="mono">2</td>
+              <td>skill_tissue</td>
+              <td>IIT Roorkee · Kanpur K40</td>
+              <td class="num">11</td>
+              <td class="num">—</td>
+            </tr>
+            <tr>
+              <td class="mono">3</td>
+              <td>GreedyIsntReal</td>
+              <td>IIT Madras · Gandhinagar G08</td>
+              <td class="num">10</td>
+              <td class="num">13:52:23</td>
+            </tr>
+            <tr class="is-ours">
+              <td class="mono">4</td>
+              <td>BTech in CP</td>
+              <td>Rishihood University · Gandhinagar G86</td>
+              <td class="num">10</td>
+              <td class="num">15:11:29</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
-    <div class="container content-layout">
-      <!-- Sticky Desktop Table of Contents -->
-      <aside class="toc" aria-label="On this page">
-        <p class="toc-title">On this page</p>
-        <nav class="toc-nav">
-          <a href="#morning" data-toc-link>Before the Contest</a>
-          <a href="#problems" data-toc-link>Problem Grid</a>
-          <a href="#timeline" data-toc-link>5-Hour Flow</a>
-          <a href="#scoreboard" data-toc-link>Top of the Board</a>
-          <a href="#gallery" data-toc-link>Photos &amp; Freeze</a>
-          <a href="#takeaways" data-toc-link>Takeaways &amp; Credits</a>
-        </nav>
-      </aside>
+    <section id="takeaways" class="post-section">
+      <h2>What Stuck With Me</h2>
+      <ul class="takeaways">
+        <li>
+          <strong>Clean execution beats panic.</strong> Keeping penalties at zero gave us breathing room even when the final hour got tight.
+        </li>
+        <li>
+          <strong>Physical state is part of the contest.</strong> You can't always control sleep before a regional, so having muscle memory for reading, splitting, and debugging matters more than feeling 100%.
+        </li>
+        <li>
+          <strong>The freeze is its own sport.</strong> Sitting at the top before freeze and watching the final reveal settle at 4th still feels like a massive step forward from where our year started.
+        </li>
+      </ul>
 
-      <article class="article">
-        <!-- Section 1: Before the Contest -->
-        <section id="morning" class="section">
-          <div class="section-header">
-            <span class="section-index">01</span>
-            <h2>Before the Contest</h2>
-          </div>
-
-          <p class="lead-prose">
-            The hardest part of regional morning isn't always the first problem — it's the two hours before the terminal unlocks.
-          </p>
-
-          <p>
-            The night before, I couldn't fall asleep until past midnight. Around 12:15 I gave up waiting it out, took a paracetamol just to take the edge off and drift off, and finally crashed close to 1:00 AM. Alarm went off around 7:15 AM. Quick freshen-up, breakfast, and straight to the centre.
-          </p>
-
-          <p>
-            Sitting before the start, I started feeling a bit warm and noticeably tense. You do the usual checks — breathing slowly, reminding yourself you've already done the reps, trying not to spiral before a single line of C++ is written.
-          </p>
-
-          <div class="mini-timeline" aria-label="Morning sequence before contest start">
-            <div class="mini-step">
-              <span class="mini-time mono">12:15 AM</span>
-              <span class="mini-dot"></span>
-              <span class="mini-text">Still awake — took a paracetamol to ease the restlessness and get some sleep.</span>
-            </div>
-            <div class="mini-step">
-              <span class="mini-time mono">01:00 AM</span>
-              <span class="mini-dot"></span>
-              <span class="mini-text">Finally asleep. Roughly six hours left before regional morning kicked off.</span>
-            </div>
-            <div class="mini-step">
-              <span class="mini-time mono">07:15 AM</span>
-              <span class="mini-dot"></span>
-              <span class="mini-text">Woke up, freshened up, grabbed breakfast, and headed to Gandhinagar Centre G86.</span>
-            </div>
-            <div class="mini-step">
-              <span class="mini-time mono">Pre-Start</span>
-              <span class="mini-dot mini-dot-amber"></span>
-              <span class="mini-text">Started feeling warm and tense at the desk. Focused on slowing down and staying calm.</span>
-            </div>
-          </div>
-
-          <blockquote class="callout">
-            Once the contest actually began, the noise faded into the routine we'd built over the past year with Priyanshu bhaiya, Amod bhaiya, and Nakul sir.
-          </blockquote>
-        </section>
-
-        <!-- Section 2: Problem Grid -->
-        <section id="problems" class="section">
-          <div class="section-header">
-            <span class="section-index">02</span>
-            <h2>The 11-Problem Grid</h2>
-          </div>
-
-          <p class="section-desc">
-            Click any problem badge to inspect its slot and notes. Ten green boxes with zero red penalties — and E &amp; L left as the story of the freeze.
-          </p>
-
-          <div class="problem-grid" id="problemGrid" role="list" aria-label="Problem status list"></div>
-
-          <div class="problem-detail" id="problemDetail" aria-live="polite">
-            <div class="problem-detail-head">
-              <div class="problem-detail-title">
-                <span class="detail-badge" id="detailBadge">A</span>
-                <span id="detailHeading">Problem A</span>
-              </div>
-              <span class="detail-status" id="detailStatus">AC · 0 WA</span>
-            </div>
-            <p class="detail-body" id="detailBody"></p>
-            <p class="detail-hint">
-              Tip: Edit <code class="inline-code">scripts/data.js</code> to drop in who solved each problem, exact timestamps, and your post-mortem on E and L.
-            </p>
-          </div>
-        </section>
-
-        <!-- Section 3: Interactive 5-Hour Contest Flow -->
-        <section id="timeline" class="section">
-          <div class="section-header">
-            <span class="section-index">03</span>
-            <h2>The 5-Hour Contest Flow</h2>
-          </div>
-
-          <p class="section-desc">
-            Expand any phase to view notes, pacing, and placeholders where you can fill in exact keyboard handoffs and funny moments from G86.
-          </p>
-
-          <div class="timeline-controls">
-            <div class="filter-pills" id="phaseFilters" role="tablist" aria-label="Filter contest phases">
-              <button class="pill is-active" type="button" data-filter="all">All Phases</button>
-              <button class="pill" type="button" data-filter="opening">Opening</button>
-              <button class="pill" type="button" data-filter="mid">Mid-Contest</button>
-              <button class="pill" type="button" data-filter="freeze">Freeze</button>
-              <button class="pill" type="button" data-filter="reveal">Reveal</button>
-            </div>
-
-            <div class="timeline-bulk">
-              <button class="text-btn" id="expandAllBtn" type="button">Expand all</button>
-              <span aria-hidden="true" class="muted">·</span>
-              <button class="text-btn" id="collapseAllBtn" type="button">Collapse all</button>
-            </div>
-          </div>
-
-          <div class="timeline-list" id="timelineList"></div>
-        </section>
-
-        <!-- Section 4: Top of the Board Scoreboard -->
-        <section id="scoreboard" class="section">
-          <div class="section-header">
-            <span class="section-index">04</span>
-            <h2>Top of the Board</h2>
-          </div>
-
-          <p class="section-desc">
-            Official multi-site regional top four across Kanpur, Gandhinagar, and Pune (hosted by CSJM University, Kanpur).
-          </p>
-
-          <div class="scoreboard-toolbar">
-            <div class="segmented" role="group" aria-label="Scoreboard view mode">
-              <button class="seg-btn is-active" type="button" data-board-mode="final">Final Standing</button>
-              <button class="seg-btn" type="button" data-board-mode="freeze">Before Freeze</button>
-            </div>
-            <span class="board-note" id="boardNote">Showing official final standings.</span>
-          </div>
-
-          <div class="table-wrap">
-            <table class="scoreboard-table">
-              <thead>
-                <tr>
-                  <th>Rank</th>
-                  <th>Team</th>
-                  <th>Institute &amp; Site</th>
-                  <th class="num">Solved</th>
-                  <th class="num">Total Time</th>
-                  <th class="num">Last AC / Note</th>
-                </tr>
-              </thead>
-              <tbody id="scoreboardBody"></tbody>
-            </table>
-          </div>
-        </section>
-
-        <!-- Section 5: Photos & Scoreboard Screenshot -->
-        <section id="gallery" class="section">
-          <div class="section-header">
-            <span class="section-index">05</span>
-            <h2>Photos &amp; Freeze Snapshots</h2>
-          </div>
-
-          <p class="section-desc">
-            Drop images right onto any card to preview them locally before saving them to <code class="inline-code">assets/</code> and committing to GitHub.
-          </p>
-
-          <div class="gallery-grid" id="galleryGrid">
-            <label class="dropzone" data-slot="team">
-              <input type="file" accept="image/*" hidden />
-              <div class="dropzone-empty">
-                <span class="dropzone-icon" aria-hidden="true">+</span>
-                <span class="dropzone-title">Team Photo</span>
-                <span class="dropzone-sub">Priyanshu, Amod &amp; Jigyasu · drop or click</span>
-              </div>
-              <img class="dropzone-preview" alt="Team photo preview" hidden />
-              <button class="dropzone-clear" type="button" aria-label="Remove preview" hidden>×</button>
-            </label>
-
-            <label class="dropzone" data-slot="centre">
-              <input type="file" accept="image/*" hidden />
-              <div class="dropzone-empty">
-                <span class="dropzone-icon" aria-hidden="true">+</span>
-                <span class="dropzone-title">Gandhinagar Centre G86</span>
-                <span class="dropzone-sub">Contest hall / desk setup · drop or click</span>
-              </div>
-              <img class="dropzone-preview" alt="Gandhinagar centre preview" hidden />
-              <button class="dropzone-clear" type="button" aria-label="Remove preview" hidden>×</button>
-            </label>
-
-            <label class="dropzone" data-slot="freeze">
-              <input type="file" accept="image/*" hidden />
-              <div class="dropzone-empty">
-                <span class="dropzone-icon" aria-hidden="true">+</span>
-                <span class="dropzone-title">Scoreboard Freeze</span>
-                <span class="dropzone-sub">Rank 1 before freeze moment · drop or click</span>
-              </div>
-              <img class="dropzone-preview" alt="Scoreboard freeze preview" hidden />
-              <button class="dropzone-clear" type="button" aria-label="Remove preview" hidden>×</button>
-            </label>
-          </div>
-        </section>
-
-        <!-- Section 6: Takeaways & Credits -->
-        <section id="takeaways" class="section">
-          <div class="section-header">
-            <span class="section-index">06</span>
-            <h2>Takeaways &amp; Credits</h2>
-          </div>
-
-          <div class="takeaways-grid">
-            <div class="takeaway-card">
-              <span class="takeaway-num mono">01</span>
-              <h3>Clean execution beats panic</h3>
-              <p>Keeping WA penalties at zero gave us breathing room even when the final hour got tight and the board froze.</p>
-            </div>
-
-            <div class="takeaway-card">
-              <span class="takeaway-num mono">02</span>
-              <h3>Physical state is part of the contest</h3>
-              <p>You can't always control sleep before a regional. Having muscle memory for reading, splitting, and debugging matters more than feeling 100%.</p>
-            </div>
-
-            <div class="takeaway-card">
-              <span class="takeaway-num mono">03</span>
-              <h3>The freeze is its own sport</h3>
-              <p>Sitting at Rank 1 before freeze and watching the final reveal settle at 4th still feels like a massive step forward from where our year started.</p>
-            </div>
-          </div>
-
-          <div class="credits-box">
-            <p class="mono-label">SHOUTOUTS</p>
-            <p>
-              Huge gratitude to <strong>Priyanshu bhaiya</strong> and <strong>Amod bhaiya</strong> for keeping the terminal steady through all five hours, and to <strong>Nakul sir</strong> for the guidance throughout the year.
-            </p>
-          </div>
-        </section>
-      </article>
-    </div>
+      <p class="credits">
+        Grateful to <strong>Priyanshu bhaiya</strong> and <strong>Amod bhaiya</strong> for keeping the desk steady through all five hours, and to <strong>Nakul sir</strong> for the guidance throughout the year.
+      </p>
+    </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>
-        <strong>BTech in CP</strong> · Rishihood University · ICPC Kanpur Multi-Site Regional 2026
-      </p>
-      <p class="footer-meta mono">
-        Press <kbd>T</kbd> to switch theme · Built for GitHub Pages
-      </p>
+      <span>BTech in CP · Rishihood University · 2026</span>
+      <span>Press <kbd>T</kbd> to toggle theme</span>
     </div>
   </footer>
 
-  <script src="./scripts/data.js"></script>
   <script src="./scripts/main.js"></script>
 </body>
 </html>
